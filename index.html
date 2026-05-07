@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>M1 Intel — Hotel Sales CRM for multi-property teams</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">M1</span>
+        <span>M1 Intel</span>
+      </a>
+      <div class="nav-links">
+        <a href="#product">Product</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#case">Customers</a>
+        <a href="#faq">FAQs</a>
+      </div>
+      <div class="nav-cta">
+        <a href="#" class="btn btn-ghost btn-sm">Sign in</a>
+        <a href="#demo" class="btn btn-primary btn-sm">Book demo →</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" data-screen-label="Hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="tag">New</span>
+          <span>Matrix 2.0 — Group Rooms &amp; Events reporting is live</span>
+        </div>
+        <h1>The hotel sales CRM<br>built for <em>multi&#8209;property</em> teams.</h1>
+        <p class="lead">Centralize leads from Engine, Meeting Broker and brand portals. Track group pipeline across every property. Replace Delphi without losing a deal.</p>
+        <div class="hero-actions">
+          <a href="#demo" class="btn btn-accent">Book a demo →</a>
+          <a href="#product" class="btn btn-ghost">See the product</a>
+        </div>
+        <div class="hero-meta">
+          <span><span class="dot"></span> Live in 200+ properties</span>
+          <span>·</span>
+          <span>SOC 2 Type II</span>
+          <span>·</span>
+          <span>Built by hotel operators</span>
+        </div>
+
+        <div class="dash-frame">
+          <div class="ticker">
+            <span class="ld"></span>
+            <span id="ticker-text">Live · 12 leads in queue</span>
+          </div>
+          <div class="toast" id="toast">
+            <div class="ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div>
+              <b id="toast-title">Lead won — $48,200</b>
+              <small id="toast-sub">Acme Corp · The Riverside Hotel</small>
+            </div>
+          </div>
+          <div class="dash">
+            <div class="dash-topbar">
+              <div class="traffic"><span></span><span></span><span></span></div>
+              <div class="url">app.m1intel.com / dashboard</div>
+              <div class="right">
+                <span>⌘ K</span>
+                <span style="width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#7C5CFF,#22D3EE);"></span>
+              </div>
+            </div>
+            <aside class="dash-side">
+              <div class="side-section">Workspace</div>
+              <div class="side-item active">
+                <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg>
+                Dashboard
+              </div>
+              <div class="side-item">
+                <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16"></rect><path d="M4 9h16"></path></svg>
+                Inbox <span class="count">23</span>
+              </div>
+              <div class="side-item">
+                <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"></path><path d="M7 14l4-4 4 4 5-5"></path></svg>
+                Pipeline
+              </div>
+              <div class="side-item">
+                <svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"></circle><path d="M5 21v-2a4 4 0 014-4h6a4 4 0 014 4v2"></path></svg>
+                Accounts
+              </div>
+              <div class="side-section">Properties</div>
+              <div class="side-item"><span style="background:#7C5CFF;width:8px;height:8px;border-radius:2px;display:inline-block"></span> Riverside Hotel</div>
+              <div class="side-item"><span style="background:#22D3EE;width:8px;height:8px;border-radius:2px;display:inline-block"></span> Bayview Suites</div>
+              <div class="side-item"><span style="background:#34D399;width:8px;height:8px;border-radius:2px;display:inline-block"></span> The Standard</div>
+              <div class="side-item"><span style="background:#F5C26B;width:8px;height:8px;border-radius:2px;display:inline-block"></span> Cedar Plaza</div>
+              <div class="side-item" style="color:var(--ink-4)">+ 18 more</div>
+            </aside>
+
+            <div class="dash-main">
+              <div class="dash-h">
+                <h3>Pipeline overview <small>· last 30 days</small></h3>
+                <div class="actions">
+                  <span class="pill">Week</span>
+                  <span class="pill solid">Month</span>
+                  <span class="pill">Quarter</span>
+                </div>
+              </div>
+              <div class="kpis">
+                <div class="kpi">
+                  <div class="kpi-label">Open pipeline</div>
+                  <div class="kpi-value" id="kpi-1">$4.82M</div>
+                  <div class="kpi-delta up">▲ 12.4% vs last mo</div>
+                  <svg class="kpi-spark" width="60" height="20" viewBox="0 0 60 20"><polyline fill="none" stroke="#7C5CFF" stroke-width="1.5" points="0,15 10,12 20,14 30,8 40,10 50,4 60,6"></polyline></svg>
+                </div>
+                <div class="kpi">
+                  <div class="kpi-label">Won this mo</div>
+                  <div class="kpi-value" id="kpi-2">$1.34M</div>
+                  <div class="kpi-delta up">▲ 8.1%</div>
+                  <svg class="kpi-spark" width="60" height="20" viewBox="0 0 60 20"><polyline fill="none" stroke="#22D3EE" stroke-width="1.5" points="0,17 10,14 20,12 30,13 40,9 50,8 60,5"></polyline></svg>
+                </div>
+                <div class="kpi">
+                  <div class="kpi-label">Avg response</div>
+                  <div class="kpi-value" id="kpi-3">2h 14m</div>
+                  <div class="kpi-delta up">▼ 38m faster</div>
+                  <svg class="kpi-spark" width="60" height="20" viewBox="0 0 60 20"><polyline fill="none" stroke="#34D399" stroke-width="1.5" points="0,4 10,8 20,7 30,11 40,12 50,14 60,15"></polyline></svg>
+                </div>
+                <div class="kpi">
+                  <div class="kpi-label">Win rate</div>
+                  <div class="kpi-value" id="kpi-4">34.2%</div>
+                  <div class="kpi-delta up">▲ 2.6pt</div>
+                  <svg class="kpi-spark" width="60" height="20" viewBox="0 0 60 20"><polyline fill="none" stroke="#F5C26B" stroke-width="1.5" points="0,12 10,11 20,9 30,10 40,7 50,6 60,4"></polyline></svg>
+                </div>
+              </div>
+
+              <div class="pipe-wrap">
+                <div class="panel">
+                  <h4>Group sales pipeline <span class="more">22 leads · 4 stages</span></h4>
+                  <div class="kanban">
+                    <div class="col">
+                      <div class="col-h"><span class="name">New</span><span class="ct">6</span></div>
+                      <div class="col-stripe stripe-1"></div>
+                      <div class="card-lead"><div class="name">Northwind Pharma</div><div class="meta"><span>RFP · 280rn</span><span class="val">$96K</span></div></div>
+                      <div class="card-lead"><div class="name">Globex Holdings</div><div class="meta"><span>RFP · 120rn</span><span class="val">$52K</span></div></div>
+                      <div class="card-lead"><div class="name">Initech Annual</div><div class="meta"><span>Group · 90rn</span><span class="val">$38K</span></div></div>
+                    </div>
+                    <div class="col">
+                      <div class="col-h"><span class="name">Qualifying</span><span class="ct">7</span></div>
+                      <div class="col-stripe stripe-2"></div>
+                      <div class="card-lead"><div class="name">Soylent Conf</div><div class="meta"><span>Group · 410rn</span><span class="val">$184K</span></div></div>
+                      <div class="card-lead"><div class="name">Wayne Enterprises</div><div class="meta"><span>LNR · 24rn</span><span class="val">$28K</span></div></div>
+                      <div class="card-lead"><div class="name">Stark Foundation</div><div class="meta"><span>Group · 60rn</span><span class="val">$44K</span></div></div>
+                    </div>
+                    <div class="col">
+                      <div class="col-h"><span class="name">Proposal</span><span class="ct">5</span></div>
+                      <div class="col-stripe stripe-3"></div>
+                      <div class="card-lead"><div class="name">Dunder Mifflin</div><div class="meta"><span>RFP · 78rn</span><span class="val">$31K</span></div></div>
+                      <div class="card-lead"><div class="name">Hooli Q3 Off-site</div><div class="meta"><span>Group · 220rn</span><span class="val">$112K</span></div></div>
+                    </div>
+                    <div class="col">
+                      <div class="col-h"><span class="name">Won</span><span class="ct">4</span></div>
+                      <div class="col-stripe stripe-4"></div>
+                      <div class="card-lead"><div class="name">Acme Corp</div><div class="meta"><span>Group · 96rn</span><span class="val">$48K</span></div></div>
+                      <div class="card-lead"><div class="name">Cyberdyne Sales</div><div class="meta"><span>LNR · 48rn</span><span class="val">$22K</span></div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="panel">
+                  <h4>Activity feed <span class="more">live</span></h4>
+                  <div class="activity" id="activity">
+                    <div class="act"><div class="dot green"></div><div class="who"><b>Maya R.</b> moved <b>Acme Corp</b> to Won</div><div class="when">just now</div></div>
+                    <div class="act"><div class="dot"></div><div class="who"><b>Inbox</b> · new RFP from <b>Globex</b></div><div class="when">2m</div></div>
+                    <div class="act"><div class="dot cyan"></div><div class="who"><b>James K.</b> sent proposal to <b>Hooli</b></div><div class="when">14m</div></div>
+                    <div class="act"><div class="dot amber"></div><div class="who"><b>Dunder Mifflin</b> · proposal expires in 2d</div><div class="when">1h</div></div>
+                    <div class="act"><div class="dot"></div><div class="who"><b>Liam C.</b> qualified <b>Stark Foundation</b></div><div class="when">3h</div></div>
+                    <div class="act"><div class="dot green"></div><div class="who"><b>Cyberdyne</b> contract signed · LNR live</div><div class="when">5h</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos" data-screen-label="Logos">
+      <div class="container">
+        <div class="logos-label">Trusted by hotel management companies operating 200+ properties</div>
+        <div class="logos-row">
+          <div class="logo-cell serif">Kriya</div>
+          <div class="logo-cell bold">RIVERPOINT</div>
+          <div class="logo-cell mono"><span class="dot"></span>BH·HOSP</div>
+          <div class="logo-cell serif">Concierge</div>
+          <div class="logo-cell bold">STILL 88</div>
+          <div class="logo-cell mono">EMA Hospitality</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" data-screen-label="Features">
+      <div class="container">
+        <span class="section-eyebrow">Capabilities</span>
+        <h2 class="section-title">Everything your sales team<br>needs in one place.</h2>
+        <p class="section-sub">Matrix consolidates lead capture, group pipeline, reporting and account history — built for hotel sales reality, not generic B2B.</p>
+
+        <div class="feat-grid">
+          <div class="feat">
+            <div class="feat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16"></rect><path d="M4 9h16M9 4v5"></path></svg>
+            </div>
+            <h3>Centralized lead inbox</h3>
+            <p>Every RFP from Engine, Meeting Broker, and brand portals lands in one inbox. Auto-routed by property and signed-in within seconds.</p>
+            <div class="tag-row">
+              <span class="tag">Engine</span><span class="tag">Meeting Broker</span><span class="tag">Cvent</span><span class="tag">Brand portals</span>
+            </div>
+            <div class="feat-visual">
+              <div class="v-inbox">
+                <div class="item new"><div class="src cv">CV</div><div class="t"><b>Globex Q2 Off-site</b><span>120 room nights · 3 nts</span></div><div class="v">$52K</div></div>
+                <div class="item"><div class="src mb">MB</div><div class="t"><b>Northwind Pharma</b><span>280 room nights · 5 nts</span></div><div class="v">$96K</div></div>
+                <div class="item"><div class="src bp">BP</div><div class="t"><b>Marriott RFP — Stark Foundation</b><span>60 room nights · 2 nts</span></div><div class="v">$44K</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="feat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 14l4-4 4 4 5-5"></path></svg>
+            </div>
+            <h3>Multi-property pipeline</h3>
+            <p>See every property's pipeline in one view. Slice by salesperson, segment, date — auto-generated weekly readouts replace your Monday spreadsheet ritual.</p>
+            <div class="tag-row">
+              <span class="tag">Portfolio view</span><span class="tag">Auto reports</span><span class="tag">Forecasting</span>
+            </div>
+            <div class="feat-visual">
+              <div class="v-chart">
+                <svg viewBox="0 0 320 120" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.4"></stop><stop offset="100%" stop-color="#7C5CFF" stop-opacity="0"></stop></linearGradient>
+                    <linearGradient id="g2" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#22D3EE" stop-opacity="0.3"></stop><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"></stop></linearGradient>
+                  </defs>
+                  <path d="M0,90 L20,82 L40,86 L60,70 L80,72 L100,58 L120,62 L140,48 L160,52 L180,40 L200,44 L220,30 L240,34 L260,22 L280,26 L300,18 L320,14 L320,120 L0,120 Z" fill="url(#g1)"></path>
+                  <path d="M0,90 L20,82 L40,86 L60,70 L80,72 L100,58 L120,62 L140,48 L160,52 L180,40 L200,44 L220,30 L240,34 L260,22 L280,26 L300,18 L320,14" fill="none" stroke="#7C5CFF" stroke-width="1.8"></path>
+                  <path d="M0,100 L20,96 L40,98 L60,88 L80,90 L100,82 L120,84 L140,76 L160,78 L180,72 L200,74 L220,66 L240,68 L260,60 L280,62 L300,56 L320,52 L320,120 L0,120 Z" fill="url(#g2)"></path>
+                  <path d="M0,100 L20,96 L40,98 L60,88 L80,90 L100,82 L120,84 L140,76 L160,78 L180,72 L200,74 L220,66 L240,68 L260,60 L280,62 L300,56 L320,52" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-dasharray="3 3"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="feat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 21 12 16 8"></polyline><polyline points="8 8 3 12 8 16"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg>
+            </div>
+            <h3>The Delphi alternative your team will actually use</h3>
+            <p>Migrate from Delphi, STS Cloud or Hotel Sales Pro without losing account history. Modern interface, real keyboard shortcuts, and you own your data — not your franchisor.</p>
+            <div class="tag-row">
+              <span class="tag">⌘K command bar</span><span class="tag">Native data export</span><span class="tag">Free migration</span>
+            </div>
+            <div class="feat-visual">
+              <div class="v-compare">
+                <div class="compare-card them">
+                  <div class="ttl">Legacy CRM</div>
+                  <div class="ll"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FB7185" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> Locked-in data</div>
+                  <div class="ll"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FB7185" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> UI from 2008</div>
+                  <div class="ll"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FB7185" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> No keyboard shortcuts</div>
+                </div>
+                <div class="compare-card us">
+                  <div class="ttl" style="color: var(--accent)">Matrix</div>
+                  <div class="ll"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> You own your data</div>
+                  <div class="ll"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Modern, fast UI</div>
+                  <div class="ll"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> ⌘K everything</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feat">
+            <div class="feat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l4 8 8 1-6 6 2 8-8-4-8 4 2-8-6-6 8-1z"></path></svg>
+            </div>
+            <h3>Built by hotel operators</h3>
+            <p>Matrix is from the team behind Kriya Hotels &amp; Kriya RevGEN, acquired by Lighthouse. We built the CRM we wished existed when we ran sales — not a generic SaaS retrofit.</p>
+            <div class="tag-row">
+              <span class="tag">Operator-led</span><span class="tag">Lighthouse alum</span>
+            </div>
+            <div class="feat-visual">
+              <div class="v-origin">
+                <div class="head">// Origin</div>
+                <div class="quote">"After 20 years running hotels and watching teams fight Delphi, we just built it ourselves."</div>
+                <div class="who">— Founders, M1 Intel</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="product" data-screen-label="Product">
+      <div class="container">
+        <span class="section-eyebrow">Inside Matrix</span>
+        <h2 class="section-title">A closer look at the product.</h2>
+        <p class="section-sub">Pick a workflow — every screen is built for the speed and patterns hotel sales actually use.</p>
+
+        <div class="prod-tabs" id="prod-tabs">
+          <button class="prod-tab active" data-tab="0"><span class="num">01</span> Lead inbox</button>
+          <button class="prod-tab" data-tab="1"><span class="num">02</span> Pipeline</button>
+          <button class="prod-tab" data-tab="2"><span class="num">03</span> Reports</button>
+          <button class="prod-tab" data-tab="3"><span class="num">04</span> Accounts</button>
+        </div>
+
+        <div class="prod-panel active" data-panel="0">
+          <div>
+            <h3>Every lead, one inbox</h3>
+            <p>Your sales team stops switching between Engine, Meeting Broker and ten brand portals. Matrix pulls every RFP into a single triage queue with auto-routing rules per property.</p>
+            <ul>
+              <li>Auto-route by property, market segment, room block size</li>
+              <li>SLA timers — never miss a 24-hour brand-portal response</li>
+              <li>Native templates for proposal, decline, hold</li>
+              <li>Read-it-once: leads disappear from the queue when handled</li>
+            </ul>
+            <div style="margin-top:24px"><a href="#demo" class="btn btn-ghost btn-sm">See it live →</a></div>
+          </div>
+          <div class="prod-screen">
+            <div class="dash-topbar" style="height:36px"><div class="traffic"><span></span><span></span><span></span></div><div class="url">app.m1intel.com / inbox</div></div>
+            <div style="padding:18px;display:flex;flex-direction:column;gap:10px">
+              <div class="dash-h"><h3 style="font-size:15px;margin:0">Triage queue <small>· 23 unhandled</small></h3><span class="pill solid">All properties</span></div>
+              <div class="v-inbox" style="padding:0">
+                <div class="item new"><div class="src cv">CV</div><div class="t"><b>Globex Q2 Off-site Conference</b><span>Engine · 120 room nights · arrives 2026-06-12</span></div><div class="v">$52K</div></div>
+                <div class="item new"><div class="src mb">MB</div><div class="t"><b>Northwind Pharma Annual</b><span>Meeting Broker · 280 rn · arrives 2026-08-04</span></div><div class="v">$96K</div></div>
+                <div class="item"><div class="src bp">BP</div><div class="t"><b>Stark Foundation Retreat</b><span>Marriott RFP · 60 rn · arrives 2026-05-20</span></div><div class="v">$44K</div></div>
+                <div class="item"><div class="src cv">CV</div><div class="t"><b>Soylent Industry Summit</b><span>Engine · 410 rn · arrives 2026-09-15</span></div><div class="v">$184K</div></div>
+                <div class="item"><div class="src mb">MB</div><div class="t"><b>Wayne Enterprises LNR</b><span>Meeting Broker · 24 rn/wk · LNR renewal</span></div><div class="v">$28K</div></div>
+                <div class="item"><div class="src bp">BP</div><div class="t"><b>Hooli Q3 All-hands</b><span>Hilton portal · 220 rn · arrives 2026-07-22</span></div><div class="v">$112K</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-panel" data-panel="1">
+          <div>
+            <h3>Pipeline that mirrors how groups actually move</h3>
+            <p>Drag-and-drop kanban with hotel-specific stages: New, Tentative, Definite, Cancelled. Pace tracking, group block visibility and revenue-on-the-books at every stage.</p>
+            <ul>
+              <li>Stages tuned to RFP / LNR / Group / Catering</li>
+              <li>Live pace vs target by property, segment, salesperson</li>
+              <li>Probability-weighted forecast for the revenue manager</li>
+              <li>Block holds visible alongside transient inventory</li>
+            </ul>
+          </div>
+          <div class="prod-screen">
+            <div class="dash-topbar" style="height:36px"><div class="traffic"><span></span><span></span><span></span></div><div class="url">app.m1intel.com / pipeline</div></div>
+            <div style="padding:18px">
+              <div class="dash-h" style="margin-bottom:14px"><h3 style="font-size:15px;margin:0">Group pipeline <small>· $4.82M open</small></h3><span class="pill solid">Q2 2026</span></div>
+              <div class="kanban" style="height:300px">
+                <div class="col"><div class="col-h"><span class="name">New</span><span class="ct">6</span></div><div class="col-stripe stripe-1"></div><div class="card-lead"><div class="name">Northwind Pharma</div><div class="meta"><span>280rn</span><span class="val">$96K</span></div></div><div class="card-lead"><div class="name">Globex Q2</div><div class="meta"><span>120rn</span><span class="val">$52K</span></div></div></div>
+                <div class="col"><div class="col-h"><span class="name">Tentative</span><span class="ct">7</span></div><div class="col-stripe stripe-2"></div><div class="card-lead"><div class="name">Soylent Conf</div><div class="meta"><span>410rn</span><span class="val">$184K</span></div></div><div class="card-lead"><div class="name">Stark Found.</div><div class="meta"><span>60rn</span><span class="val">$44K</span></div></div></div>
+                <div class="col"><div class="col-h"><span class="name">Definite</span><span class="ct">5</span></div><div class="col-stripe stripe-3"></div><div class="card-lead"><div class="name">Hooli Q3</div><div class="meta"><span>220rn</span><span class="val">$112K</span></div></div><div class="card-lead"><div class="name">Dunder Mifflin</div><div class="meta"><span>78rn</span><span class="val">$31K</span></div></div></div>
+                <div class="col"><div class="col-h"><span class="name">Won</span><span class="ct">4</span></div><div class="col-stripe stripe-4"></div><div class="card-lead"><div class="name">Acme Corp</div><div class="meta"><span>96rn</span><span class="val">$48K</span></div></div><div class="card-lead"><div class="name">Cyberdyne</div><div class="meta"><span>48rn</span><span class="val">$22K</span></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-panel" data-panel="2">
+          <div>
+            <h3>Reports that write themselves</h3>
+            <p>Sales Readout, Group Rooms &amp; Events, RFP performance — auto-generated and emailed weekly. Customize once, never update a spreadsheet again.</p>
+            <ul>
+              <li>Weekly Sales Readout, auto-emailed Monday morning</li>
+              <li>Group Rooms &amp; Events (GRE) reporting for ownership</li>
+              <li>Custom dashboards per role: GM, DOSM, asset manager</li>
+              <li>One-click export to Excel, PDF, board-ready PowerPoint</li>
+            </ul>
+          </div>
+          <div class="prod-screen">
+            <div class="dash-topbar" style="height:36px"><div class="traffic"><span></span><span></span><span></span></div><div class="url">app.m1intel.com / reports / weekly</div></div>
+            <div style="padding:22px">
+              <div class="kpis">
+                <div class="kpi"><div class="kpi-label">Pipeline value</div><div class="kpi-value">$4.82M</div><div class="kpi-delta up">▲ 12.4%</div></div>
+                <div class="kpi"><div class="kpi-label">Definite</div><div class="kpi-value">$1.92M</div><div class="kpi-delta up">▲ 6.8%</div></div>
+                <div class="kpi"><div class="kpi-label">Pace vs LY</div><div class="kpi-value">+8.4%</div><div class="kpi-delta up">▲ ahead</div></div>
+                <div class="kpi"><div class="kpi-label">RFP wins</div><div class="kpi-value">23 / 67</div><div class="kpi-delta up">34.3%</div></div>
+              </div>
+              <div class="panel" style="margin-top:14px">
+                <h4>Pace by property</h4>
+                <div class="v-chart" style="height:140px">
+                  <svg viewBox="0 0 320 100" preserveAspectRatio="none">
+                    <defs><linearGradient id="g3" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.4"></stop><stop offset="100%" stop-color="#7C5CFF" stop-opacity="0"></stop></linearGradient></defs>
+                    <path d="M0,70 L40,60 L80,52 L120,40 L160,42 L200,28 L240,30 L280,18 L320,12 L320,100 L0,100 Z" fill="url(#g3)"></path>
+                    <path d="M0,70 L40,60 L80,52 L120,40 L160,42 L200,28 L240,30 L280,18 L320,12" fill="none" stroke="#7C5CFF" stroke-width="2"></path>
+                    <line x1="0" y1="48" x2="320" y2="48" stroke="#5A5A68" stroke-width="1" stroke-dasharray="2 4"></line>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="prod-panel" data-panel="3">
+          <div>
+            <h3>Accounts that follow the customer, not the property</h3>
+            <p>One account record across your entire portfolio. When a corporate client books at three of your hotels, your team sees one customer — not three orphan files.</p>
+            <ul>
+              <li>Cross-property account history and total revenue</li>
+              <li>Contact deduplication and merge tools</li>
+              <li>Notes, files, emails — all on the timeline</li>
+              <li>Salesperson handoff without losing context</li>
+            </ul>
+          </div>
+          <div class="prod-screen">
+            <div class="dash-topbar" style="height:36px"><div class="traffic"><span></span><span></span><span></span></div><div class="url">app.m1intel.com / accounts / acme-corp</div></div>
+            <div style="padding:22px">
+              <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+                <div style="width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#7C5CFF,#22D3EE);display:grid;place-items:center;color:#fff;font-weight:600">A</div>
+                <div><div style="font-size:18px;font-weight:500">Acme Corp</div><div style="font-family:var(--mono);font-size:11px;color:var(--ink-4)">Corporate · 4 properties · since 2022</div></div>
+                <div style="margin-left:auto;display:flex;gap:8px"><span class="pill solid">$284K LTV</span></div>
+              </div>
+              <div class="kpis" style="grid-template-columns:repeat(3,1fr)">
+                <div class="kpi"><div class="kpi-label">Total room nights</div><div class="kpi-value">1,284</div></div>
+                <div class="kpi"><div class="kpi-label">Avg ADR</div><div class="kpi-value">$221</div></div>
+                <div class="kpi"><div class="kpi-label">Active deals</div><div class="kpi-value">3</div></div>
+              </div>
+              <div class="panel" style="margin-top:14px">
+                <h4>Activity timeline</h4>
+                <div class="activity">
+                  <div class="act"><div class="dot green"></div><div class="who"><b>Group block</b> won — Riverside, 96 rn</div><div class="when">today</div></div>
+                  <div class="act"><div class="dot cyan"></div><div class="who"><b>Email</b> · proposal sent to Jane Patel</div><div class="when">3d</div></div>
+                  <div class="act"><div class="dot"></div><div class="who"><b>Note</b> · prefers Bayview for execs</div><div class="when">1w</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" data-screen-label="Pricing">
+      <div class="container">
+        <span class="section-eyebrow">Pricing</span>
+        <h2 class="section-title">Priced per property,<br>not per seat.</h2>
+        <p class="section-sub">No surprise per-user fees. Everyone on your team gets access — that's how a CRM should work.</p>
+
+        <div class="price-grid">
+          <div class="price">
+            <div><div class="price-name">Single Property</div></div>
+            <div><div class="price-amt">$249<small>/mo per property</small></div><p class="price-desc" style="margin-top:8px">For independent hotels and single-asset operators starting fresh.</p></div>
+            <ul>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Centralized lead inbox</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Group pipeline + kanban</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Unlimited users</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Standard reports</li>
+            </ul>
+            <a href="#demo" class="btn btn-ghost" style="justify-content:center">Start trial →</a>
+          </div>
+
+          <div class="price featured">
+            <span class="badge">Most popular</span>
+            <div><div class="price-name">Portfolio</div></div>
+            <div><div class="price-amt">$199<small>/mo per property</small></div><p class="price-desc" style="margin-top:8px">For management companies running 5–50 properties. Volume pricing built in.</p></div>
+            <ul>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Everything in Single Property</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Multi-property portfolio dashboard</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Cross-property accounts</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Custom Sales Readout reports</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Free Delphi / STS migration</li>
+            </ul>
+            <a href="#demo" class="btn btn-accent" style="justify-content:center">Book a demo →</a>
+          </div>
+
+          <div class="price">
+            <div><div class="price-name">Enterprise</div></div>
+            <div><div class="price-amt">Custom</div><p class="price-desc" style="margin-top:8px">50+ properties, brand requirements or PMS integrations. We'll build the contract around you.</p></div>
+            <ul>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Everything in Portfolio</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> SSO / SCIM / audit logs</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> PMS &amp; revenue mgmt integrations</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Dedicated CSM</li>
+            </ul>
+            <a href="#demo" class="btn btn-ghost" style="justify-content:center">Talk to sales →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="case" data-screen-label="Case">
+      <div class="container">
+        <span class="section-eyebrow">Customer story</span>
+        <h2 class="section-title">A 24-property operator<br>cut response time by 71%.</h2>
+        <div class="case">
+          <div>
+            <p class="case-quote">Matrix replaced three spreadsheets, two inboxes, and our old CRM in the first quarter. Our DOSMs got their Mondays back, and our pipeline visibility went from monthly to live.</p>
+            <div class="case-author">
+              <div class="case-avatar">JK</div>
+              <div class="who"><b>Jordan Kessler</b><span>VP Sales · Riverpoint Hospitality (24 properties)</span></div>
+            </div>
+          </div>
+          <div class="case-stats">
+            <div class="case-stat"><div class="n">71<small>%</small></div><div class="l">Faster average lead response time</div></div>
+            <div class="case-stat"><div class="n">$2.4<small>M</small></div><div class="l">Additional group revenue in year one</div></div>
+            <div class="case-stat"><div class="n">3<small>×</small></div><div class="l">More RFPs handled per salesperson</div></div>
+            <div class="case-stat"><div class="n">11<small>d</small></div><div class="l">Time to migrate from legacy CRM</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" data-screen-label="FAQ">
+      <div class="container">
+        <span class="section-eyebrow">FAQs</span>
+        <h2 class="section-title">Questions, answered.</h2>
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q">How long does Delphi or STS Cloud migration take?<span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></button>
+            <div class="faq-a"><div class="faq-a-inner">Most management companies are live in 7–14 days. We migrate your account history, contacts, and open opportunities for free. Our team handles the export from your legacy system and validates everything before go-live.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Do you integrate with our PMS and revenue management system?<span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></button>
+            <div class="faq-a"><div class="faq-a-inner">Yes. Matrix integrates with Opera, Mews, Cloudbeds, IDeaS, Duetto and Lighthouse via direct API. Custom integrations are available on Enterprise plans.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Is pricing really per property, not per seat?<span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></button>
+            <div class="faq-a"><div class="faq-a-inner">Yes. Front desk, GMs, asset managers, ownership — everyone on your team gets access. We don't believe in punishing CRM adoption with seat fees.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Who owns the data?<span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></button>
+            <div class="faq-a"><div class="faq-a-inner">You do. Native one-click export to CSV/Parquet at any time. No franchisor lock-in, no proprietary formats. If you ever leave, you take everything with you.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">What about security and SOC 2?<span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></button>
+            <div class="faq-a"><div class="faq-a-inner">Matrix is SOC 2 Type II certified. Data is encrypted at rest (AES-256) and in transit (TLS 1.3). SSO, SCIM and full audit logs are available on Enterprise.</div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Can I see Matrix before booking a demo?<span class="chev"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></button>
+            <div class="faq-a"><div class="faq-a-inner">The interactive product tour above gives you a real feel for the inbox, pipeline, reports and accounts views — same UI your team would use day-to-day.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" data-screen-label="Demo">
+      <div class="container">
+        <div class="cta-card">
+          <div>
+            <span class="section-eyebrow">Book a demo</span>
+            <h2>See Matrix on your portfolio.</h2>
+            <p>30-minute walkthrough with someone who's run hotel sales — not a pitch deck. We'll show you exactly how your team would use Matrix on day one.</p>
+            <div style="margin-top:24px;display:flex;gap:24px;font-family:var(--mono);font-size:12px;color:var(--ink-3);text-transform:uppercase;letter-spacing:0.08em;flex-wrap:wrap">
+              <span>30 min</span><span>·</span><span>No prep needed</span><span>·</span><span>Same-week migration</span>
+            </div>
+          </div>
+          <form class="cta-form" id="demo-form">
+            <div class="cta-row">
+              <div><label>First name</label><input type="text" name="first" required placeholder="Jordan" /></div>
+              <div><label>Last name</label><input type="text" name="last" required placeholder="Kessler" /></div>
+            </div>
+            <div><label>Work email</label><input type="email" name="email" required placeholder="jordan@hospitality.co" /></div>
+            <div class="cta-row">
+              <div><label>Company</label><input type="text" name="company" required placeholder="Acme Hospitality" /></div>
+              <div><label>Properties</label><select name="properties" required><option value="">Select…</option><option>1 property</option><option>2–10 properties</option><option>11–50 properties</option><option>50+ properties</option></select></div>
+            </div>
+            <button type="submit" class="btn btn-accent submit-btn">Schedule my demo →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <a href="#" class="logo"><span class="logo-mark">M1</span><span>M1 Intel</span></a>
+            <p>Hotel sales CRM built for multi-property management companies. Centralize leads, track pipeline, replace Delphi.</p>
+            <div class="hero-meta" style="justify-content:flex-start"><span><span class="dot"></span> All systems operational</span></div>
+          </div>
+          <div class="foot-col"><h5>Product</h5><ul><li><a href="#">Lead inbox</a></li><li><a href="#">Pipeline</a></li><li><a href="#">Reports</a></li><li><a href="#">Accounts</a></li><li><a href="#">Integrations</a></li></ul></div>
+          <div class="foot-col"><h5>Company</h5><ul><li><a href="#">About</a></li><li><a href="#">Customers</a></li><li><a href="#">Careers</a></li><li><a href="#">Blog</a></li><li><a href="#">Press</a></li></ul></div>
+          <div class="foot-col"><h5>Compare</h5><ul><li><a href="#">vs Delphi</a></li><li><a href="#">vs STS Cloud</a></li><li><a href="#">vs Event Temple</a></li><li><a href="#">vs Cendyn</a></li><li><a href="#">vs Hotel Sales Pro</a></li></ul></div>
+          <div class="foot-col"><h5>Resources</h5><ul><li><a href="#">Docs</a></li><li><a href="#">Changelog</a></li><li><a href="#">Status</a></li><li><a href="#">Security</a></li><li><a href="#">Contact</a></li></ul></div>
+        </div>
+        <div class="foot-bottom">
+          <span>© 2026 M1 Intel · Made by hotel operators in Atlanta, GA</span>
+          <div class="links"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">SOC 2</a><a href="#">DPA</a></div>
+        </div>
+        <div class="big-logo" aria-hidden="true">M1·INTEL</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const tabs = document.querySelectorAll('.prod-tab');
+    const panels = document.querySelectorAll('.prod-panel');
+    tabs.forEach(t => t.addEventListener('click', () => {
+      tabs.forEach(x => x.classList.remove('active'));
+      panels.forEach(x => x.classList.remove('active'));
+      t.classList.add('active');
+      document.querySelector('.prod-panel[data-panel="' + t.dataset.tab + '"]').classList.add('active');
+    }));
+
+    document.querySelectorAll('.faq-item .faq-q').forEach(b => {
+      b.addEventListener('click', () => b.parentElement.classList.toggle('open'));
+    });
+
+    const form = document.getElementById('demo-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const wrap = form.parentElement;
+      wrap.innerHTML = '<div class="cta-success"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="9 12 12 15 17 10"></polyline></svg><h3>You\'re booked.</h3><p>Check your inbox for a calendar link from us within 5 minutes.</p></div>';
+    });
+
+    const tickerTexts = ['Live · 12 leads in queue','Live · Pipeline updated','Live · 3 new RFPs (Engine)','Live · Weekly readout sent','Live · Acme Corp won — $48K'];
+    const toastData = [
+      { t: 'Lead won — $48,200', s: 'Acme Corp · The Riverside Hotel' },
+      { t: 'New RFP — Globex Q2', s: 'Engine · 120 room nights · $52K' },
+      { t: 'Proposal sent', s: 'Hooli Q3 Off-site · 220 rn' },
+      { t: 'Account merged', s: 'Stark Industries → Stark Foundation' },
+      { t: 'SLA at risk', s: 'Northwind RFP · 4h to brand response' }
+    ];
+    let ti = 0;
+    setInterval(() => {
+      ti = (ti + 1) % tickerTexts.length;
+      const tk = document.getElementById('ticker-text'); if (tk) tk.textContent = tickerTexts[ti];
+      const toast = document.getElementById('toast');
+      if (toast) {
+        toast.style.animation = 'none';
+        void toast.offsetWidth;
+        toast.style.animation = 'toastIn .4s ease both';
+        document.getElementById('toast-title').textContent = toastData[ti].t;
+        document.getElementById('toast-sub').textContent = toastData[ti].s;
+      }
+    }, 3500);
+  </script>
+</body>
+</html>
